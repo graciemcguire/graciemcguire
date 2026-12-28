@@ -1,18 +1,7 @@
-<div align="center">
-  <h1>    Hi, I'm Gracie 👋</h1>
-     😎 Pronouns: they/ella </br>
-     🗽 Based: NYC </br>
-     <!-- 🔭 Currently working on: Software Engineer II at WP Engine </br> -->
-     <!-- 🌱 Currently learning: beginning stages of learning Swift! </br>   -->
-     🛹 After hours: falling off skateboards & readin books
-     📚  </br>
-</br>
+# Hi, I'm Gracie 👋
 
-  <h2 align="center">📫 Say hi! </h2>
-  <p align="center">
-    <a target="_blank"href="https://www.linkedin.com/in/graciemcguire/"><img src="https://img.shields.io/badge/linkedin-%230077B5.svg?&&style=plastic&logo=linkedin" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
-    <a href="mailto:hi@gracie.fun?subject=Hola%20Gracie"><img src="https://img.shields.io/badge/gmail-%23D14836.svg?&style=plastic&logo=gmail" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
-  </p>
-</div> 
+I'm a software engineer who likes React, TypeScript, and making things accessible. Most recently at WP Engine.
 
- 
+After hours, I'm typically falling off of skateboards and reading books.
+
+Say hi at [hi@gracie.fun](mailto:hi@gracie.fun?subject=Hola%20Gracie) or on [LinkedIn](https://www.linkedin.com/in/graciemcguire/).
